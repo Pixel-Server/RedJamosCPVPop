@@ -32,7 +32,7 @@ public abstract class MinecraftMixin {
     @Unique
     private boolean optimizer$isFast(ItemStack stack) {
         return stack.is(Items.END_CRYSTAL) || stack.is(Items.OBSIDIAN)
-                || stack.is(Items.RESPAWN_ANCHOR) || stack.is(Items.GLOWSTONE)
+                || stack.is(Items.GLOWSTONE)
                 || stack.is(Items.RAIL) || stack.is(Items.POWERED_RAIL)
                 || stack.is(Items.DETECTOR_RAIL) || stack.is(Items.ACTIVATOR_RAIL)
                 || stack.is(Items.TNT_MINECART);
