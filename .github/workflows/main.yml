@@ -9,7 +9,7 @@ jobs:
         run: |
           mkdir -p src/main/java/dev/optimizer/mixin src/main/resources
           mv Optimizer.java src/main/java/dev/optimizer/
-          mv MinecraftMixin.java MultiPlayerGameModeMixin.java src/main/java/dev/optimizer/mixin/
+          mv *Mixin.java src/main/java/dev/optimizer/mixin/
           mv fabric.mod.json crystaloptimizer.mixins.json src/main/resources/
       - uses: actions/setup-java@v4
         with:
@@ -23,4 +23,3 @@ jobs:
         with:
           name: crystal-optimizer-jar
           path: build/libs/*.jar
-          
