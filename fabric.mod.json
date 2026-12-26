@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "crystaloptimizer",
+  "version": "1.0.0",
+  "name": "Crystal Optimizer",
+  "description": "No place delay for crystals, anchors and carts.",
+  "environment": "client",
+  "entrypoints": { "client": ["dev.optimizer.Optimizer"] },
+  "mixins": ["crystaloptimizer.mixins.json"],
+  "depends": { "fabricloader": ">=0.18.1", "minecraft": "1.21.11", "fabric-api": "*", "java": ">=21" }
+}
